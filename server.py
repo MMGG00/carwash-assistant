@@ -4,7 +4,7 @@ from typing import Literal
 import psycopg
 from mcp.server.mcpserver import MCPServer
 
-mcp = MCPServer("waterway")
+mcp = MCPServer("carwash")
 
 PRICES = {
     "Express Clean": (11, 25),

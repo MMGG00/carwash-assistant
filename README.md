@@ -1,4 +1,4 @@
-# waterway-assistant
+# carwash-assistant
 
 Answers customer questions at a car wash register. A FastAPI app sends the question to Claude along with the wash's packages and rules, and saves every question and answer in Postgres (Neon) so I can find what the knowledge file is missing.
 
@@ -6,7 +6,7 @@ Answers customer questions at a car wash register. A FastAPI app sends the quest
 
 Built while learning LLM apps, with Claude as a tutor. Claude wrote the chat page.
 
-Personal project, not affiliated with Waterway.
+The packages and prices are from Waterway Carwash, where I work. This is a personal project, not an official Waterway app.
 
 ## What it does
 
@@ -24,8 +24,8 @@ Personal project, not affiliated with Waterway.
 With Docker:
 
 ```
-docker build -t waterway-assistant .
-docker run -p 8080:8080 -e ANTHROPIC_API_KEY=your-key -e DATABASE_URL=your-neon-line waterway-assistant
+docker build -t carwash-assistant .
+docker run -p 8080:8080 -e ANTHROPIC_API_KEY=your-key -e DATABASE_URL=your-neon-line carwash-assistant
 ```
 
 ## Deploy

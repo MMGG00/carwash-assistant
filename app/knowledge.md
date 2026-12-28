@@ -1,4 +1,4 @@
-# Waterway Carwash knowledge (draft, Miguel's words + brochure)
+# Car wash knowledge
 
 ## Packages (single wash / unlimited monthly)
 - Express Clean ($11 / $25): exterior wash and spot-free rinse.
